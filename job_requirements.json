@@ -1,0 +1,10 @@
+{
+    "required_skills": [
+        "Python",
+        "SQL",
+        "Machine Learning",
+        "Git"
+    ],
+    "minimum_experience": 2,
+    "education": "MCA"
+}

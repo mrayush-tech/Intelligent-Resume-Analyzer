@@ -1,0 +1,17 @@
+Name: Ayush Kumar
+
+Email: ayush@gmail.com
+
+Phone: 9876543210
+
+Skills:
+Python
+Java
+SQL
+Machine Learning
+
+Experience:
+3 Years
+
+Education:
+MCA

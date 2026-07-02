@@ -1,0 +1,17 @@
+{
+    "candidate": "Ayush Kumar",
+    "email": "ayush@gmail.com",
+    "phone": "9876543210",
+    "experience": 3,
+    "education": "MCA",
+    "matched_skills": [
+        "Python",
+        "SQL",
+        "Machine Learning"
+    ],
+    "missing_skills": [
+        "Git"
+    ],
+    "score": 82,
+    "recommendation": "Hire"
+}
